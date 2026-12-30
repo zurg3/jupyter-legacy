@@ -1,10 +1,26 @@
-# Core modules (mandatory)
-jupyterlite-core==0.8.7
-jupyterlab~=4.6.6
-notebook~=7.6.5
+# zurg3's JupyterLite legacy deployment
 
-# Python kernel (optional)
-jupyterlite-pyodide-kernel==0.8.7
+# Core modules
+jupyterlite-core==0.8.8
+jupyterlab==4.6.7
+notebook==7.6.6
 
-# JavaScript kernel (optional)
+# Kernels
+jupyterlite-pyodide-kernel==0.8.8
 jupyterlite-javascript-kernel==0.3.0
+
+# Languages
+jupyterlab-language-pack-ru-RU
+
+# JupyterLite
+jupyterlite-xeus==7.0.0
+jupyterlite-terminal==1.8.0
+
+# JupyterLab extensions
+jupyterlab-open-url-parameter
+jupyterlab-spreadsheet-editor
+
+# Themes
+jupyterlab-night
+jupyterlab-miami-nights
+theme-darcula
